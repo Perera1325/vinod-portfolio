@@ -92,3 +92,27 @@ button:hover {
     transform: scale(1.05);
     background-color: #334155;
 }
+.research-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.research-card {
+    background-color: #1e293b;
+    padding: 25px;
+    width: 300px;
+    border-radius: 12px;
+    transition: 0.3s;
+    text-align: left;
+}
+
+.research-card h3 {
+    color: #22d3ee;
+}
+
+.research-card:hover {
+    transform: scale(1.05);
+    background-color: #334155;
+}
