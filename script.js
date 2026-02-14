@@ -1,3 +1,5 @@
-function scrollToProjects() {
-    alert("Projects section coming on Day 2 🔥");
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
 }
