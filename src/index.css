@@ -1,0 +1,38 @@
+const Hero = () => {
+  return (
+    <section className="min-h-screen flex flex-col justify-center items-center text-center px-6">
+      
+      <h1 className="text-5xl md:text-6xl font-bold mb-6">
+        B.V.R. Perera
+      </h1>
+
+      <h2 className="text-xl md:text-2xl text-gray-400 mb-6">
+        Computer Science & EEE Undergraduate | Cybersecurity | DevOps | WSO2 Tech Stack
+      </h2>
+
+      <p className="max-w-2xl text-gray-300 mb-8">
+        Building secure, scalable and intelligent systems that integrate
+        software engineering, infrastructure automation and electrical
+        engineering innovation.
+      </p>
+
+      <div className="flex gap-4">
+        <a 
+          href="#projects"
+          className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg transition"
+        >
+          View Projects
+        </a>
+
+        <a 
+          href="/cv.pdf"
+          className="border border-gray-500 px-6 py-3 rounded-lg hover:bg-gray-800 transition"
+        >
+          Download CV
+        </a>
+      </div>
+    </section>
+  )
+}
+
+export default Hero
