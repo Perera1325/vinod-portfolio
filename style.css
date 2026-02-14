@@ -116,3 +116,35 @@ button:hover {
     transform: scale(1.05);
     background-color: #334155;
 }
+.architecture-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.architecture-card {
+    background-color: #1e293b;
+    padding: 25px;
+    width: 300px;
+    border-radius: 12px;
+    transition: 0.3s;
+    text-align: left;
+}
+
+.architecture-card h3 {
+    color: #38bdf8;
+}
+
+.architecture-card:hover {
+    transform: scale(1.05);
+    background-color: #334155;
+}
+.project-card,
+.skill-card,
+.research-card,
+.architecture-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+}
