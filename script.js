@@ -4,16 +4,23 @@ function scrollToSection(id) {
     });
 }
 
-window.addEventListener("scroll", function() {
-    const cards = document.querySelectorAll(".project-card, .skill-card, .research-card, .architecture-card");
-    const triggerBottom = window.innerHeight * 0.8;
+window.addEventListener("scroll", reveal);
+
+function reveal() {
+    const cards = document.querySelectorAll(
+        ".project-card, .skill-card, .research-card, .architecture-card"
+    );
+
+    const windowHeight = window.innerHeight;
 
     cards.forEach(card => {
-        const boxTop = card.getBoundingClientRect().top;
+        const elementTop = card.getBoundingClientRect().top;
 
-        if(boxTop < triggerBottom) {
-            card.style.opacity = 1;
+        if (elementTop < windowHeight - 100) {
+            card.style.opacity = "1";
             card.style.transform = "translateY(0)";
         }
     });
-});
+}
+
+reveal();

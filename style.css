@@ -1,121 +1,70 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #0f172a;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
     color: white;
     text-align: center;
 }
 
 header {
     padding: 40px;
-    background: linear-gradient(90deg, #0f172a, #1e293b);
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
 }
 
 h1 {
-    font-size: 40px;
-    letter-spacing: 3px;
-}
-
-.hero {
-    padding: 100px 20px;
-}
-
-button {
-    padding: 15px 30px;
-    background-color: #38bdf8;
-    border: none;
-    color: black;
-    font-weight: bold;
-    cursor: pointer;
-    border-radius: 8px;
-}
-
-button:hover {
-    background-color: #0ea5e9;
+    font-size: 42px;
+    letter-spacing: 2px;
 }
 
 .section {
     padding: 80px 20px;
 }
 
-.skills-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.skill-card {
-    background-color: #1e293b;
-    padding: 20px;
-    width: 250px;
-    border-radius: 10px;
-    transition: 0.3s;
-}
-
-.skill-card:hover {
-    transform: scale(1.05);
-    background-color: #334155;
-}
-.projects-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 25px;
-}
-
-.project-card {
-    background-color: #1e293b;
-    padding: 25px;
-    width: 300px;
-    border-radius: 12px;
-    transition: 0.3s;
-    text-align: left;
-}
-
-.project-card h3 {
-    color: #38bdf8;
-}
-
-.project-card a {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 8px 15px;
-    background-color: #38bdf8;
-    color: black;
-    text-decoration: none;
-    border-radius: 6px;
+button {
+    padding: 12px 25px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
     font-weight: bold;
+    cursor: pointer;
 }
 
-.project-card:hover {
-    transform: scale(1.05);
-    background-color: #334155;
-}
-.research-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 25px;
+button:hover {
+    background: #0ea5e9;
 }
 
-.research-card {
-    background-color: #1e293b;
+/* Glass Cards */
+.project-card,
+.skill-card,
+.research-card,
+.architecture-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
     padding: 25px;
-    width: 300px;
-    border-radius: 12px;
-    transition: 0.3s;
+    width: 280px;
+    border-radius: 15px;
+    transition: 0.4s;
     text-align: left;
+    opacity: 0;
+    transform: translateY(40px);
 }
 
-.research-card h3 {
-    color: #22d3ee;
-}
-
-.research-card:hover {
+.project-card:hover,
+.skill-card:hover,
+.research-card:hover,
+.architecture-card:hover {
     transform: scale(1.05);
-    background-color: #334155;
 }
+
+/* Containers */
+.projects-container,
+.skills-container,
+.research-container,
 .architecture-container {
     display: flex;
     flex-wrap: wrap;
@@ -123,28 +72,12 @@ button:hover {
     gap: 25px;
 }
 
-.architecture-card {
-    background-color: #1e293b;
-    padding: 25px;
-    width: 300px;
-    border-radius: 12px;
-    transition: 0.3s;
-    text-align: left;
-}
-
-.architecture-card h3 {
-    color: #38bdf8;
-}
-
-.architecture-card:hover {
-    transform: scale(1.05);
-    background-color: #334155;
-}
-.project-card,
-.skill-card,
-.research-card,
-.architecture-card {
-    opacity: 0;
-    transform: translateY(40px);
-    transition: all 0.6s ease;
+/* Responsive */
+@media (max-width: 768px) {
+    .project-card,
+    .skill-card,
+    .research-card,
+    .architecture-card {
+        width: 90%;
+    }
 }
